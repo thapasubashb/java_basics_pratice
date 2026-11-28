@@ -22,8 +22,7 @@ public class LearnEncapulation {
     }
 
     public static void main(String[] args) {
-        System.out.println(
-                "this is how it works the following things can't we access oustide of this until yougive them ");
+        System.out.println( "this is how it works the following things can't we access oustide of this until yougive them ");
 
     }
 

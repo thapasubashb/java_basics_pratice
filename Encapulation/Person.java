@@ -7,7 +7,7 @@ public class Person {
         LearnEncapulation obj = new LearnEncapulation();
 
         obj.setAge(10);
-        System.out.println(obj.setAge());
+        System.out.println(obj.getAge());
     }
 
 }
