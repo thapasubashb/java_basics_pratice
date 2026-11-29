@@ -1,3 +1,5 @@
+package Basic_topic;
+
 import java.util.Arrays;
 
 // 1. Changed the class name so it doesn't conflict with java.lang.String

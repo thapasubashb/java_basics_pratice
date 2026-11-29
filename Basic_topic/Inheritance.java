@@ -1,4 +1,13 @@
 
+package Basic_topic;
+
+class Vechial {
+    int wheels;
+
+    void start() {
+        System.out.println("The vehicle has started");
+    }
+}
 
 public class Inheritance extends Vechial{
 
