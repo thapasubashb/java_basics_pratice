@@ -1,0 +1,24 @@
+
+
+Java Abstract Class :-
+-------------------
+
+The abstract class in Java cannot be instantiated (we cannot create objects of
+abstract classes). We use the abstract keyword to declare an abstract class.
+
+. An abstract class can have both the regular methods and abstract methods.
+
+. A method that doesn't have its body is known as an abstract method.
+
+. Though abstract classes cannot be instantiated, we can create subclasses
+  from it. We can then access members of the abstract class using the object
+  of the subclass.
+
+. If the abstract class includes any abstract method, then all the child classes
+  inherited from the abstract superclass must provide the implementations of the
+  abstract method.
+
+
+ 
+
+
