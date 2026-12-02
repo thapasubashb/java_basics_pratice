@@ -1,0 +1,20 @@
+
+
+
+
+Anonymous Classes in Java :- 
+-------------------------
+
+. In Jaya, a class can contain another class known as nested class. It's possible to
+  create a nested class without giving any name.
+
+. A nested class that doesn't have any name is known as an anonymous class.
+
+
+
+Anonymous classes usually extend subclasses or implement interfaces.
+Here, Type can be
+
+ 1. a superclass that an anonymous class extends
+
+ 2. an interface that an anonymous class implements

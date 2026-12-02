@@ -1,0 +1,99 @@
+
+
+Core Idea: What is a Nested Class?
+A nested class is a class declared inside another class.
+The surrounding class is called the outer class (or enclosing class).
+
+Java has two main categories of nested classes:-
+----------------------------------------------
+1.Non-static nested class (commonly called an inner class)
+2.Static nested class
+
+
+
+1. Inner Class (Non-Static Nested Class)
+---------------------------------------
+  An inner class is tied to a specific instance (object) of the outer class.
+
+
+Key Points to Know :-
+
+ . Requires an outer object first: You cannot create an inner class object on its own. 
+   You must first create an outer class object, then create the inner class object using that outer object.
+
+ . Full access to outer members: An inner class can directly read and modify all fields and methods of the outer 
+   class—including private ones—because it holds a hidden link to that outer object.
+
+ . Cannot have static members (in classic Java): Because it belongs to an instance rather than the class itself, 
+   it cannot declare regular instance static fields or static methods (except compile-time static final constants 
+   in older Java versions; modern Java allows static members only in limited cases, so it is best to keep inner 
+   classes focused on instance behavior).
+
+ . Supports access modifiers: An inner class can be public, protected, package-private (default), or private.  
+   Making it private hides it completely outside the outer class.
+
+
+
+When to Use an Inner Class:-
+. The helper class only makes sense for one specific outer object.
+. The helper class needs frequent, direct access to the outer object's private instance variables.
+
+
+
+2. Static Nested Class
+----------------------
+  A static nested class uses the static keyword. Even though it is written inside the outer class, 
+  it does not belong to any single outer object.
+
+
+Key Points to Know :-
+
+ . No outer object needed: You instantiate it directly using the outer class name (new Outer.StaticNested()).
+
+ . No direct access to outer instance variables: Because there is no outer object attached, 
+   it cannot directly use non-static fields or non-static methods of the outer class.
+
+ . Can access static members of the outer class: It can directly use static fields and static methods 
+   of the outer class (even private static ones).
+
+ . Can access instance members only via an object reference: If a static nested class has a BankAccount 
+   reference passed into it or created inside it, it can use account.balance through that object.
+
+ . Can contain its own static and non-static members: It behaves much like a regular top-level class, 
+   just grouped inside the outer class.
+
+
+
+When to Use a Static Nested Class
+. The helper class is logically related to the outer class, but does not need the outer class's instance variables.
+. You want to avoid the extra memory overhead and hidden reference to an outer object.
+. Common real-world examples: Builder classes, map Entry classes, or linked-list Node classes.
+
+
+Example :-
+
+public class LearnInnerClass{
+
+    class Toy {
+
+       int price;
+
+    }
+
+     static class Playstation{
+
+       int mrp;
+    }
+
+  public static void main(String[] args) {
+
+    LearnInnerClass obj = new LearnInnerClass();
+
+    Toy toy = obj.new Toy();
+
+    toy.price = 45;
+
+    Playstation ply = new LearnInnerClass.Playstation();
+
+  }
+}
