@@ -11,3 +11,47 @@ Java Interfaces :-
 
 . To use an interface, other classes must implement it. We use the implements
   keyword to implement an interface.
+
+. you can implement multiple interface in an class, which we can't do in abstract class
+           
+     interface[A]  interface[B]
+            [A]    [B]
+              \    /
+                [C] 
+
+
+  . there is an default function also in interface, where we can use it when there is an interface and
+    thousands of class have implemented it and if i want create an new method inside the interface then it 
+    will show redline in all those thousands of class's so to avoid that and also only those class which want to 
+    use that we method can use that new method created in the interface also but this default function help. 
+    method which is created in the interface  we use teh declare function, i can override it and use it only in
+    those class which i need them and for other it will give the default output of that
+
+    example :- 
+
+     default void woman(){ // default is the keyword to use when you are in that type of suituation.
+
+     }      
+
+
+
+Advantages of Java Interfaces :-
+-----------------------------
+
+. Similar to abstract classes, interfaces help us to achieve abstraction in Java.
+
+. Interfaces are also used to achieve multiple inheritance in Java.
+
+. Note: All the methods inside an interface are implicitly public and all fields
+  are implicitly public static final.
+
+example:-
+interface Line {
+...
+}
+interface Polygon {
+...
+}
+class Rectangle implements Line, Polygon {
+...
+}
