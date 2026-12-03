@@ -20,7 +20,7 @@ abstract class Vechile { // when i use abstract keyword then we can create an ob
     abstract void speed();// i can just do this only not use flower breacket and just create like this only because abstract can't have body          
     abstract int slow(int a);
     void honk(){
-        System.out.println("i can create normal methods and call them from the extend class itself don't need to override, but if i want i can also");
+        System.out.println("i can create normal methods and call them from the extended class itself don't need to override, but if i want i can also");
     }
     abstract void gair();
 }

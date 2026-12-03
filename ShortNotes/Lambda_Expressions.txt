@@ -1,0 +1,23 @@
+
+
+
+Lambda Expression :-
+
+
+(int x) -> x+1             // Single declared-type argument
+(int x) -> { return x+1; } // same as above
+(x) ->x+1                  // Single inferred-type argument, same as below
+x -> x+1                   // Parenthesis optional for single inferred-type case
+
+
+
+(String s) -> s.length()             // Single declared-type argument
+(Thread t) -> { t.start(); }         // Single declared-type argument
+s -> s.length()                      // Single inferred-type argument
+t -> {t.start0; }                    // Single inferred-type argument
+
+
+
+(int x, int y) -> x+y               // Multiple declared-type parameters
+(x,y) -> x+y                        // Multiple inferred-type parameters
+

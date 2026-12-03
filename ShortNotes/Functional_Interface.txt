@@ -1,0 +1,32 @@
+
+
+
+
+Functional Interfaces :-
+---------------------
+
+
+. An Interface that contains exactly one abstract method is known as a functional
+interface.
+
+. Functional Interfaces introduced in Java 8 allow us to use a lambda expression to
+initiate the interface's method and avoid using lengthy codes for the anonymous
+class implementation.
+
+. lambda expression only works on functional interface.
+
+
+
+
+Example :-
+
+
+// interface
+@FunctionalInterface
+
+  intarface Sample{
+
+  // abstract method
+  int calculate(int val);
+
+}
