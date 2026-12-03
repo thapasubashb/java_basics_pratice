@@ -1,0 +1,26 @@
+
+
+Java Polymorphism :-
+-----------------
+
+
+ . Polymorphism allows us to perform a single action in different ways. In other
+   words, polymorphism allows you to define one interface and have multiple
+   implementations.
+
+ . The word "poly" means many and "morphs" means forms, So it
+   means many forms. 
+   
+ 
+There are two types of Polymorphisms :-
+
+ 1. Compile-time Polymorphism.  - " Method Overloading is also known as Compile-time Polymorphism " becomes
+                                    it checks which method to call at compile time and it figures out by 
+                                    the parameters number and datatype.
+
+ 2. Runtime Polymorphism.  - " Method Overriding is also called as Runtime polymorphism " , because it executes
+                               the method at run time because it start from child class to check does it have
+                               the same method and has it changed and if yes it prints child method only or else
+                               it prints parent method , it will print child method only because it overriding the 
+                               method so. 
+
