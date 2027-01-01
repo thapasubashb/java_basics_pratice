@@ -52,3 +52,23 @@ Java IOException Exceptions :-
   . Trying to open a file that doesn't exist results in FileNotFoundException
 
   . Trying to read past the end of a file
+
+
+
+
+
+try-catch-finally block:-
+-----------------------
+
+. In Java, we can also use the finally block after the try ... catch block.
+  In this case, the finally block is always executed whether there is an exception
+  inside the try block or not.
+
+  It is a good practice to use finally block to include important cleanup code like
+  closing a file or connection.
+
+
+ Note: There are some cases when a finally block does not execute:
+  . Use of System.exit() method
+  . An exception occurs in the finally block
+  . The death of a thread
